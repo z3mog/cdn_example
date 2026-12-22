@@ -27,7 +27,7 @@ app.use(fileUpload({
 if(!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir);
 
 app.get('/', async (req, res, next) => {
-    res.redirect('https://esponjosin.xyz');
+    res.redirect('https://z3mog.xyz');
 })
 
 app.get('/status', async (req, res, next) => {
